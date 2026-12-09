@@ -6,7 +6,7 @@
 **Built on:** macOS, Unity 6.5 (6000.5.9f1), Universal 3D (URP), Meta XR All-in-One SDK v210
 
 ## Video
-[Watch the demo on YouTube](YOUTUBE-LINK-HERE)
+[Watch the demo on YouTube] (https://youtu.be/i3sRKol2DDU?si=r_4khdY1_vGE_ZKd)
 
 ## What it does
 A VR scene running on the Quest 3 with 6-DOF head tracking, hand tracking, and controller tracking.
